@@ -1,0 +1,19 @@
+{
+  "name": "DeeVoice Studio",
+  "short_name": "DeeVoice",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101914",
+  "theme_color": "#101914",
+  "description": "Record and export your own voice dataset on your device.",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
