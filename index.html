@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; script-src 'self'; media-src blob:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>DeeVoice Studio | DeeSystems</title>
+<link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon.svg" type="image/svg+xml"><meta name="theme-color" content="#101914">
+<style>
+:root{color-scheme:dark;--ink:#eef3ed;--muted:#a9baae;--lime:#cafc83;--line:#34443a}*{box-sizing:border-box}body{margin:0;background:#101914;color:var(--ink);font:16px/1.6 system-ui,sans-serif}main{max-width:920px;margin:auto;padding:clamp(22px,6vw,72px) 24px}header{margin-bottom:36px}.label{letter-spacing:.18em;color:var(--lime);font:700 .78rem monospace}h1{font-size:clamp(2.6rem,9vw,5.4rem);letter-spacing:-.075em;line-height:1;margin:18px 0}h2{font-size:1.15rem;margin:0 0 12px}.intro{font-size:1.28rem;max-width:570px;color:var(--muted)}section{background:#19261e;border:1px solid var(--line);border-radius:20px;padding:clamp(16px,4vw,30px);margin:14px 0}textarea{width:100%;min-height:110px;margin:6px 0 12px;border:1px solid var(--line);border-radius:12px;padding:14px;background:#101914;color:var(--ink);font:inherit}button{border:1px solid var(--line);border-radius:10px;padding:10px 15px;background:#293b2f;color:var(--ink);font:700 .93rem system-ui;cursor:pointer}button.primary{background:var(--lime);color:#152018}button:disabled{opacity:.48;cursor:default}button:focus-visible,textarea:focus-visible{outline:2px solid #fff;outline-offset:3px}.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}#clock{font-variant-numeric:tabular-nums;margin-left:auto}p{margin:8px 0}.muted,small{color:var(--muted)}audio{width:min(100%,360px);display:block;margin:10px 0}.take{border-top:1px solid var(--line);margin-top:15px;padding-top:12px;overflow-wrap:anywhere}footer{margin-top:25px}input{accent-color:var(--lime)}
+</style>
+<main><header><span class="label">DEESYSTEMS / AUDIO TOOLS</span><h1>DeeVoice Studio</h1><p class="intro">Record your voice. Check the quality. Export a dataset you own.</p></header>
+<section><h2>01 / Record a take</h2><label for="prompt">Text to read aloud</label><textarea id="prompt" maxlength="4000">I opened the window just before sunrise. The air was cool, the street was quiet, and for a moment I could hear the birds over the sound of the city.</textarea>
+<p><label><input id="consent" type="checkbox"> I am recording my own voice.</label></p>
+<div class="actions"><button id="record" class="primary" disabled>Start recording</button><button id="stop" disabled>Stop</button><span id="clock">00:00</span></div>
+<p id="status" role="status">Ready when you are. A take can be up to five minutes.</p></section>
+<section><h2>02 / Review and export</h2><p id="empty" class="muted">Record a take to listen back and see basic quality checks.</p><div id="takes"></div><button id="export" disabled>Download dataset ZIP</button></section>
+<footer><small>Audio stays in browser memory until you export it. Reloading clears all takes. No account, upload, or training service.</small></footer></main>
+<script type="module" src="./studio.mjs"></script>
+</html>
